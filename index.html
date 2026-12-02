@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Júlia • 15 anos</title>
+<meta name="theme-color" content="#5a3b78">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap');
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:#160f24;color:#fff;font-family:Montserrat,Arial,sans-serif;overflow-x:hidden}
+.page{min-height:100svh;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cover{background:radial-gradient(circle at 50% 38%,#9a69bb 0,#5d3b7e 34%,#271736 72%,#120c1d 100%);text-align:center}
+.glow{position:absolute;width:60vw;height:60vw;max-width:500px;max-height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,221,111,.25),transparent 65%);filter:blur(5px);animation:pulse 4s ease-in-out infinite}
+.stars{position:absolute;inset:0;background-image:radial-gradient(#ffe9a6 1px,transparent 1.5px),radial-gradient(#fff 1px,transparent 1.5px);background-size:83px 91px,127px 113px;background-position:10px 20px,40px 50px;opacity:.5;animation:drift 16s linear infinite}
+.flower{position:absolute;font-size:clamp(28px,7vw,58px);opacity:.72;filter:drop-shadow(0 0 12px rgba(255,215,120,.35))}
+.f1{left:7%;top:13%;animation:float 5s ease-in-out infinite}.f2{right:7%;top:22%;animation:float 6s 1s ease-in-out infinite}.f3{left:12%;bottom:18%;animation:float 6s .4s ease-in-out infinite}.f4{right:12%;bottom:12%;animation:float 5.5s 1.2s ease-in-out infinite}
+.cover-content{position:relative;z-index:2;padding:24px;transform:translateY(-4vh)}
+.small{font-family:Cinzel,serif;letter-spacing:5px;font-size:12px;text-transform:uppercase;opacity:.9}
+.name{font-family:Great Vibes,cursive;font-size:clamp(74px,20vw,150px);line-height:.9;margin:10px 0 0;text-shadow:0 0 28px rgba(255,224,143,.35)}
+.age{font-family:Cinzel,serif;font-size:clamp(30px,8vw,58px);letter-spacing:10px;color:#ffe49a;margin:20px 0 28px}
+.phrase{max-width:520px;margin:0 auto 36px;line-height:1.8;font-size:14px;opacity:.92}
+.enter{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border:1px solid rgba(255,228,154,.8);border-radius:999px;color:#fff;text-decoration:none;letter-spacing:2px;font-size:11px;text-transform:uppercase;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);transition:.3s}
+.enter:hover{transform:translateY(-2px);background:rgba(255,228,154,.18)}
+.scroll{position:absolute;bottom:22px;font-size:10px;letter-spacing:2px;opacity:.6}
+.section{padding:70px 22px;background:linear-gradient(180deg,#21152f,#160f24)}
+.card{width:min(520px,100%);text-align:center;padding:12px 8px}
+.eyebrow{font-family:Cinzel,serif;letter-spacing:4px;font-size:11px;color:#ffe49a;text-transform:uppercase}
+h2{font-family:Great Vibes,cursive;font-size:62px;font-weight:400;margin:12px 0 8px;color:#ffe49a}
+.message{line-height:1.9;font-size:14px;color:#f3eaf8;margin:0 auto 30px}
+.date{font-family:Cinzel,serif;font-size:19px;letter-spacing:3px;margin:10px 0;color:#fff}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px 0}
+.info div{border:1px solid rgba(255,228,154,.28);background:rgba(255,255,255,.045);border-radius:18px;padding:18px 10px}
+.label{display:block;font-size:10px;letter-spacing:2px;color:#d9c5e7;margin-bottom:8px}.value{font-size:14px;line-height:1.5}
+.buttons{display:grid;gap:12px;margin-top:24px}
+.btn{display:block;text-decoration:none;color:#fff;padding:16px;border-radius:14px;border:1px solid rgba(255,228,154,.38);background:linear-gradient(90deg,rgba(115,72,145,.75),rgba(55,35,78,.8));letter-spacing:1.5px;font-size:11px;text-transform:uppercase;transition:.3s}
+.btn:hover{transform:translateY(-2px);border-color:#ffe49a}
+.note{font-size:11px;color:#bfaec9;margin-top:18px;line-height:1.6}
+.gift{background:radial-gradient(circle at 50% 20%,#62417f 0,#241633 48%,#160f24 100%)}
+.gift-list{list-style:none;padding:0;margin:25px auto;max-width:420px}.gift-list li{padding:15px;border-bottom:1px solid rgba(255,228,154,.16);font-size:14px}.gift-list li:first-child{border-top:1px solid rgba(255,228,154,.16)}
+.footer{min-height:70svh;text-align:center;background:linear-gradient(180deg,#160f24,#0d0913);padding:80px 25px}
+.footer .name{font-size:80px}.tiny{font-size:10px;letter-spacing:3px;opacity:.6;margin-top:25px}
+.sparkle{display:inline-block;animation:twinkle 2s ease-in-out infinite}
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes revealSoft{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.cover-content .small{opacity:0;animation:revealSoft 1.2s .2s ease forwards}
+.cover-content .name{opacity:0;animation:revealSoft 1.5s .65s ease forwards}
+.cover-content .age{opacity:0;animation:revealSoft 1.3s 1.05s ease forwards}
+.cover-content .phrase{opacity:0;animation:revealSoft 1.4s 1.5s ease forwards}
+.cover-content .enter{opacity:0;animation:revealSoft 1.2s 2s ease forwards}
+@media (prefers-reduced-motion: reduce){
+  .cover-content .small,.cover-content .name,.cover-content .age,.cover-content .phrase,.cover-content .enter{animation:none;opacity:1}
+}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-15px) rotate(4deg)}}
+@keyframes pulse{0%,100%{transform:scale(.9);opacity:.6}50%{transform:scale(1.05);opacity:1}}
+@keyframes drift{from{background-position:10px 20px,40px 50px}to{background-position:90px 100px,0 0}}
+@keyframes twinkle{0%,100%{opacity:.45;transform:scale(.9)}50%{opacity:1;transform:scale(1.15)}}
+@media(max-width:420px){.info{grid-template-columns:1fr}.phrase{font-size:13px}}
+</style>
+</head>
+<body>
+<section class="page cover" id="inicio">
+<div class="stars"></div><div class="glow"></div>
+<div class="flower f1">✦</div><div class="flower f2">✧</div><div class="flower f3">✦</div><div class="flower f4">✧</div>
+<div class="cover-content">
+<div class="small">Uma noite encantada para celebrar</div>
+<div class="name">Júlia</div>
+<div class="age">15 ANOS</div>
+<p class="phrase">Alguns sonhos começam como pequenas histórias…<br>e chegam ao capítulo mais bonito quando podemos celebrá-los juntos.</p>
+<a class="enter" href="#convite">Entrar no convite <span>↓</span></a>
+</div>
+<div class="scroll">DESLIZE PARA CONTINUAR</div>
+</section>
+
+<section class="page section" id="convite">
+<div class="card">
+<div class="eyebrow">Você é nosso convidado</div>
+<h2>Uma noite especial</h2>
+<p class="message">Com muita alegria, queremos convidar você para celebrar os <strong>15 anos da Júlia</strong>. Uma noite preparada com carinho para reunir as pessoas que fazem parte da sua história.</p>
+<div class="date">03 • JULHO • 2027</div>
+<div class="info">
+<div><span class="label">HORÁRIO</span><span class="value">18h</span></div>
+<div><span class="label">LOCAL</span><span class="value">Espaço Sfaciotti</span></div>
+</div>
+<div class="buttons">
+<a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Rua%20Ant%C3%B4nio%20Jos%C3%A9%20Nurchis%2C%20277%20-%20Vila%20Yolanda%20-%20Osasco%20SP">📍 Ver localização</a>
+<a class="btn" href="#presente">🎁 Dica de presente</a>
+<a class="btn" href="#manual">✨ Manual do convidado</a>
+<a class="btn" target="_blank" href="https://wa.me/5511960879788?text=Ol%C3%A1!%20Quero%20confirmar%20minha%20presen%C3%A7a%20nos%2015%20anos%20da%20J%C3%BAlia%20%2F%2003%20de%20julho%20de%202027.">💌 Confirmar presença</a>
+</div>
+<p class="note">Rua Antônio José Nurchis, 277 • Vila Yolanda • Osasco</p>
+</div>
+</section>
+
+<section class="page section gift" id="presente">
+<div class="card">
+<div class="eyebrow">Se quiser presentear a Júlia</div>
+<h2>Com carinho</h2>
+<p class="message">Sua presença já é um presente. Mas, se quiser escolher algo para ela, aqui vão algumas ideias:</p>
+<ul class="gift-list">
+<li>📚 Livros de romance</li>
+<li>💍 Joia em prata</li>
+<li>👠 Sapato — tamanho 36</li>
+<li>💄 Maquiagem</li>
+<li>👗 Roupa — tamanho P adulto</li>
+<li>🌸 Perfume</li>
+<li>✨ Body splash</li>
+<li>🧴 Creme</li>
+<li>🫧 Produtos de skincare</li>
+</ul>
+<a class="btn" href="#presenca">💜 Confirmar presença</a>
+</div>
+</section>
+
+
+<section class="page section" id="manual">
+<div class="card">
+<div class="eyebrow">Antes de vir</div>
+<h2>Manual do convidado</h2>
+<div class="message" style="text-align:left;max-width:440px">
+<p><strong>Por favor, confirme sua presença até a data solicitada, para prepararmos tudo.</strong></p>
+<p><strong>Por favor, não ir de lilás e roxo.</strong></p>
+</div>
+<div class="buttons">
+<a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=40kfRj_ZUHY">🎵 Ouvir a música da noite</a>
+<a class="btn" href="#presenca">💜 Confirmar presença</a>
+</div>
+<p class="note">“I See the Light” — música de Enrolados / Tangled.</p>
+</div>
+</section>
+
+<section class="page footer" id="presenca">
+<div>
+<div class="small">Esperamos você</div>
+<div class="name">Júlia</div>
+<div class="age">15 ANOS</div>
+<p class="message">Que essa noite seja daquelas que ficam guardadas para sempre na memória. ✨</p>
+<a class="btn" target="_blank" href="https://wa.me/5511960879788?text=Ol%C3%A1!%20Quero%20confirmar%20minha%20presen%C3%A7a%20nos%2015%20anos%20da%20J%C3%BAlia%20%2F%2003%20de%20julho%20de%202027.">💌 Confirmar presença pelo WhatsApp</a>
+<div class="tiny">03 DE JULHO DE 2027 • 18H</div>
+</div>
+</section>
+</body>
+</html>
